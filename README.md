@@ -39,14 +39,13 @@
 
 ## Why
 
-- What user problem does this solve? Teams need a concrete starting point for building and validating new Kestra plugins without recreating the same project scaffolding from scratch.
-- Why would a team adopt this plugin in a workflow? It gives plugin authors a ready-made reference repo they can adapt alongside their own build, test, and publishing workflow.
-- What operational/business outcome does it enable? It shortens plugin delivery time, reduces setup mistakes, and makes internal or partner plugin development more repeatable.
+- Automates CoreWeave Kubernetes Service (CKS) cluster and VPC lifecycle management directly inside Kestra workflows.
+- Eliminates custom scripts for polling cluster readiness, retrieving encrypted kubeconfigs for `plugin-kubernetes`, and cleaning up GPU infrastructure.
 
 ## What
 
 - Provides plugin components under `io.kestra.plugin.coreweave`.
-- Includes classes such as `Example`, `Trigger`.
+- Includes `clusters` (`Create`, `Get`, `List`, `Delete`, `Trigger`), `vpcs` (`Create`, `List`, `Delete`), and `kubeconfig` (`Get`).
 
 ## Running Kestra locally with this plugin
 
